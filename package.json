@@ -1,0 +1,25 @@
+{
+  "name": "boiler-magic",
+  "version": "1.0.5",
+  "description": "A boilerplate generator for Node.js apps",
+  "main": "bin/boiler.js",
+  "bin": {
+    "boiler": "./bin/boiler.js"
+  },
+  "keywords": [
+    "boiler",
+    "express",
+    "cli",
+    "scaffolding",
+    "boilerplate",
+    "nodejs",
+    "boiler-toolkit",
+    "nisu",
+    "express-generator",
+    "node-boiler",
+    "express-boiler",
+    "lazy-coding"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
