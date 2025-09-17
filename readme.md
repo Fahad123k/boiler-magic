@@ -8,7 +8,7 @@ The goal is **easy-to-remember and readable commands**.
 ## 📦 Installation
 
 ```bash
-npm i boiler-toolkit
+npm i boiler-magic
 ```
 
 ---
