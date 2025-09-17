@@ -6,6 +6,14 @@
   "bin": {
     "boiler": "./bin/boiler.js"
   },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fahad123k/boiler-magic.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Fahad123k/boiler-magic/issues"
+  },
+  "homepage": "https://github.com/Fahad123k/boiler-magic#readme",
   "keywords": [
     "boiler",
     "express",
